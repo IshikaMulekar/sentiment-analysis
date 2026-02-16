@@ -1,0 +1,10 @@
+pip install Django
+pip install Numpy
+pip install Pandas
+pip install joblib
+pip install sklearn
+pip install xgboost
+pip install seaborn
+pip install matplotlib
+pip install plotly
+pip install missingno
