@@ -1,1 +1,1 @@
-# sentiment-analysis
+Research-oriented Aspect-Based Sentiment Analysis (ABSA) system using dependency parsing, syntactic feature extraction, semantic role labeling, LSTM, and hybrid feature vectors for fine-grained sentiment classification.
